@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Monthsary, My Love ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page1">
+
+  <div class="photo-bg"></div>
+  <div class="shade"></div>
+
+  <header class="topbar">
+    <div class="brand">♡</div>
+    <div class="music-mini">
+      <button id="musicBtn" class="round-btn" aria-label="Play music">♫</button>
+      <audio id="bgMusic" loop src="assets/our-song.mp3"></audio>
+    </div>
+  </header>
+
+  <main class="screen center">
+    <section class="glass hero-card">
+      <p class="eyebrow">FOR MY FAVORITE PERSON</p>
+      <h1>Happy Monthsary,<br><span>Ella, My Love!</span></h1>
+      <p class="sub">Ella, enter our special date to open your little surprise ♡</p>
+
+      <div class="pin-wrap">
+        <input id="month" type="number" min="1" max="12" placeholder="MM">
+        <span>/</span>
+        <input id="day" type="number" min="1" max="31" placeholder="DD">
+        <button id="unlockBtn" class="heart-btn">➜</button>
+      </div>
+
+      <p id="error" class="error"></p>
+      <p class="tiny">Hint: change the date in <b>script.js</b>.</p>
+    </section>
+  </main>
+
+  <div class="floating-heart">♡</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
